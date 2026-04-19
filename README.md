@@ -1,4 +1,4 @@
-# Biometric Fingerprint Synthesis using GAN and DCGAN
+# Biometric Fingerprint Synthesis using GAN and DCGAN models
 
 This project implements and compares Generative Adversarial Networks (GAN) and Deep Convolutional GANs (DCGAN) for synthetic fingerprint image generation using the SOCOFing dataset. It provides a complete end-to-end pipeline for training models, generating images, and evaluating them using a comprehensive set of 12 metrics.
 
@@ -8,7 +8,7 @@ This project implements and compares Generative Adversarial Networks (GAN) and D
 
 Biometric authentication systems, especially fingerprint-based systems, are widely used due to their uniqueness and reliability. With the advancement of deep learning, it has become possible to generate highly realistic synthetic biometric data, which introduces both opportunities (data augmentation) and risks (spoofing attacks).
 
-In this project, we:
+In this project, I:
 - Implement a baseline GAN and an improved DCGAN
 - Train both models on real fingerprint images
 - Generate synthetic fingerprint samples
